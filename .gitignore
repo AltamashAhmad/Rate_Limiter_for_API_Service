@@ -1,0 +1,9 @@
+
+# Added by cleanup: dependencies, secrets and local files
+node_modules/
+venv/
+.env
+.env.*
+!.env.example
+dump.rdb
+.DS_Store
